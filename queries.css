@@ -1,0 +1,50 @@
+@media(max-width: 1150px) {
+
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width: 800px) {
+
+    html {
+        font-size: 80%;
+    }
+
+}
+
+@media(max-width: 600px) {
+
+    html {
+        font-size: 70%;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+        padding: 0rem 2.5rem 5rem;
+        gap: 1.5rem;
+    }
+
+    .card {
+        padding: 1rem 1rem 0rem;
+    }
+
+    .cta {
+        height: 30vh;
+    }
+}
+
+@media(max-width: 500px) {
+    .card {
+        height: 30vh;
+    }
+
+    .cta-paragraph {
+        font-size: 1.5rem;
+    }
+
+    .signup-paragraph {
+        font-size: 1.2rem;
+    }
+}

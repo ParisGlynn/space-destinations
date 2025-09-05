@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+:root {
+    --light-color: #dbe4f4;
+    --mid-color: #9dbacc;
+    --dark-color: #203b61;
+}
+
+/* GENERAL */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Manrope", sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 4rem;
+    background-color: var(--mid-color);
+    padding: 0 2rem;
+}
+
+.nav-items {
+    display: flex;
+    column-gap: 15px;
+}
+
+.nav-items li {
+    list-style: none;
+}
+
+.nav-items li a {
+    text-decoration: none;
+    color: var(--dark-color);
+    font-weight: 700;
+}
+
+.nav-items li a:hover, .nav-items li a:active {
+    color: var(--light-color);
+}
+
+/* HERO */
+
+.hero {
+    background-color: var(--light-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem 0;
+    color: var(--dark-color);
+}
+
+.hero h1 {
+    font-size: 3rem;
+    letter-spacing: 0.3rem;
+}
+
+.hero p {
+    margin-top: 1.5rem;
+    font-size: 1.3rem;
+    text-align: center;
+}
+
+/* DESTINATION GRID */
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.7rem;
+    background-color: var(--light-color);
+    padding: 0rem 1.4rem 5rem;
+}
+
+.card {
+    padding: 0.5rem 1rem 0rem;
+    background-color: var(--mid-color);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 40vh;
+    color: var(--light-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 7px;
+}
+
+.card:hover {
+    background-size: auto;
+    cursor: pointer;
+}
+.moon-card {
+    background-image: url(images/moon.jpg);
+}
+
+.mars-card {
+    background-image: url(images/mars.jpg);
+}
+
+.neptune-card {
+    background-image: url(images/neptune.jpg);
+}
+
+.galaxy-card {
+    background-image: url(images/galaxy.jpg);
+}
+
+/* CTA */
+
+.cta {
+    background-color: var(--mid-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 40px;
+    height: 40vh;
+}
+
+.cta-paragraph {
+    font-size: 2rem;
+    color: var(--dark-color);
+}
+
+.btn {
+    background-color: var(--dark-color);
+    color: var(--light-color);
+    padding: 1rem 1.5rem;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.btn:hover, .btn:active {
+    transform: scale(.98);
+    cursor: pointer;
+    color: var(--mid-color);
+}
+
+/* COMPANY INFO */
+
+.company-info {
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--light-color);
+    background-image: url(images/space-bg.jpg);
+    background-position: bottom;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.company-info::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.info-heading, .info-paragraph, .info-statment {
+    z-index: 10;
+}
+
+.info-heading {
+    font-size: 1.5rem;
+    padding-bottom: 2rem;
+}
+
+.info-paragraph {
+    width: 60%;
+    padding-bottom: 1.5rem;
+}
+
+.info-statment {
+    font-size: 1.2rem;
+}
+
+/* SIGN UP */
+
+.signup {
+    height: 30vh;
+    background-color: var(--light-color);
+    color: var(--dark-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.signup-paragraph {
+    margin-bottom: 1.5rem;
+}
+
+.signup-form {
+    display: flex;
+    align-items: center;
+    column-gap: 0.8rem;
+}
+
+.signup-form input[type=text] {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border: none;
+    outline: none;
+    background:#fff;
+    color: var(--dark-color);
+}
+
+.signup-form input[type=submit] {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border: none;
+    background-color: var(--dark-color);
+    color: var(--light-color);
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+.signup-form input[type=submit]:hover, .signup-form input[type=submit]:active {
+    transform: scale(.98);
+    cursor: pointer;
+    color: var(--mid-color);
+}
+
+/* FOOTER */
+
+footer {
+    height: 25vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    background-color: var(--dark-color);
+}
+
+.social-media {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.social-media li {
+    list-style: none;
+}
+
+.social-media li a {
+    color: var(--light-color);
+}
+
+.social-media li a i {
+    font-size: 2.5rem;
+}
+
+.footer-paragraph {
+    color: var(--light-color);
+    font-size: 1.5rem;
+}
+
+
